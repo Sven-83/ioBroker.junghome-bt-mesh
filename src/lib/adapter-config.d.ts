@@ -31,6 +31,8 @@ declare global {
             notifyInstance: string;
             /** Receivers (Telegram user names, comma separated), empty = all users */
             notifyUsers: string;
+            /** Handle vacation commands from Telegram (default true) */
+            telegramCommands: boolean;
         }
     }
 }

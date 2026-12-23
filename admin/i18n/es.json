@@ -26,5 +26,7 @@
     "notify_help": "Mensaje de texto cuando se cambia una habitación a mano durante las vacaciones",
     "Telegram instance": "Instancia de Telegram",
     "Receivers": "Destinatarios",
-    "notify_users_help": "Nombres de usuario de Telegram separados por comas. Vacío: todos los usuarios de la instancia."
+    "notify_users_help": "Nombres de usuario de Telegram separados por comas. Vacío: todos los usuarios de la instancia.",
+    "Vacation commands from Telegram": "Órdenes de vacaciones desde Telegram",
+    "telegram_commands_help": "Desactivar cuando un script controla las vacaciones y responde él mismo a \"Urlaub …\"."
 }

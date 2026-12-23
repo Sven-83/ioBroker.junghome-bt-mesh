@@ -26,5 +26,7 @@
     "notify_help": "Messaggio di testo quando una stanza viene modificata a mano durante le vacanze",
     "Telegram instance": "Istanza Telegram",
     "Receivers": "Destinatari",
-    "notify_users_help": "Nomi utente Telegram separati da virgole. Vuoto: tutti gli utenti dell'istanza."
+    "notify_users_help": "Nomi utente Telegram separati da virgole. Vuoto: tutti gli utenti dell'istanza.",
+    "Vacation commands from Telegram": "Comandi vacanza da Telegram",
+    "telegram_commands_help": "Disattivare quando uno script gestisce la vacanza e risponde da solo a \"Urlaub …\"."
 }

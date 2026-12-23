@@ -341,6 +341,16 @@ export function rejoinPrevious(v: VacationState, id: string, current: number | n
 export type VacationCommand =
     { kind: 'on'; returnAt: string } | { kind: 'off' } | { kind: 'status' } | { kind: 'rejoin'; address: string };
 
+/**
+ * Whether the adapter answers a command. With the commands switched off only the button of its own message is left.
+ *
+ * @param cmd Command from Telegram
+ * @param enabled Setting "telegramCommands"
+ */
+export function handlesCommand(cmd: VacationCommand, enabled: boolean): boolean {
+    return enabled || cmd.kind === 'rejoin';
+}
+
 /** Prefix of the callback data of the "rejoin" button */
 export const REJOIN_PREFIX = 'jhbm:rejoin:';
 

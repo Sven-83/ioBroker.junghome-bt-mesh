@@ -26,5 +26,7 @@
     "notify_help": "Wiadomość tekstowa, gdy pomieszczenie zostanie zmienione ręcznie podczas urlopu",
     "Telegram instance": "Instancja Telegram",
     "Receivers": "Odbiorcy",
-    "notify_users_help": "Nazwy użytkowników Telegram oddzielone przecinkami. Puste: wszyscy użytkownicy instancji."
+    "notify_users_help": "Nazwy użytkowników Telegram oddzielone przecinkami. Puste: wszyscy użytkownicy instancji.",
+    "Vacation commands from Telegram": "Polecenia urlopowe z Telegrama",
+    "telegram_commands_help": "Wyłącz, gdy urlopem steruje skrypt i sam odpowiada na „Urlaub …”."
 }

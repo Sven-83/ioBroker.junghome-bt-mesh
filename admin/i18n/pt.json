@@ -26,5 +26,7 @@
     "notify_help": "Mensagem de texto quando uma divisão é alterada manualmente durante as férias",
     "Telegram instance": "Instância Telegram",
     "Receivers": "Destinatários",
-    "notify_users_help": "Nomes de utilizador do Telegram separados por vírgulas. Vazio: todos os utilizadores da instância."
+    "notify_users_help": "Nomes de utilizador do Telegram separados por vírgulas. Vazio: todos os utilizadores da instância.",
+    "Vacation commands from Telegram": "Comandos de férias do Telegram",
+    "telegram_commands_help": "Desative quando um script controla as férias e responde ele próprio a \"Urlaub …\"."
 }

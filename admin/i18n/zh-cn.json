@@ -26,5 +26,7 @@
     "notify_help": "假期中房间被手动修改时发送文字消息",
     "Telegram instance": "Telegram 实例",
     "Receivers": "接收者",
-    "notify_users_help": "Telegram 用户名，用逗号分隔。为空：实例的所有用户。"
+    "notify_users_help": "Telegram 用户名，用逗号分隔。为空：实例的所有用户。",
+    "Vacation commands from Telegram": "来自 Telegram 的度假命令",
+    "telegram_commands_help": "当脚本控制度假并自行回复“Urlaub …”时请关闭。"
 }

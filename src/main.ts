@@ -31,6 +31,7 @@ import {
     parseReturnAt,
     parseVacation,
     parseVacationCommand,
+    handlesCommand,
     planSetback,
     preheatFrom,
     rejoinButton,
@@ -1090,7 +1091,7 @@ class JunghomeBtMesh extends utils.Adapter {
     private async onTelegramRequest(request: unknown): Promise<void> {
         const cmd = parseVacationCommand(request);
         const instance = this.cfg?.notifyInstance;
-        if (!cmd || !instance) {
+        if (!cmd || !instance || !handlesCommand(cmd, this.cfg!.telegramCommands)) {
             return;
         }
         const chatId = (await this.getForeignStateAsync(`${instance}.communicate.requestChatId`))?.val;

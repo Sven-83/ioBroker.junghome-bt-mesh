@@ -1021,7 +1021,7 @@ class JunghomeBtMesh extends utils.Adapter {
     var _a, _b, _c;
     const cmd = (0, import_vacation.parseVacationCommand)(request);
     const instance = (_a = this.cfg) == null ? void 0 : _a.notifyInstance;
-    if (!cmd || !instance) {
+    if (!cmd || !instance || !(0, import_vacation.handlesCommand)(cmd, this.cfg.telegramCommands)) {
       return;
     }
     const chatId = (_b = await this.getForeignStateAsync(`${instance}.communicate.requestChatId`)) == null ? void 0 : _b.val;

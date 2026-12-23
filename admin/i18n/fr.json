@@ -26,5 +26,7 @@
     "notify_help": "Message texte lorsqu'une pièce est modifiée à la main pendant les vacances",
     "Telegram instance": "Instance Telegram",
     "Receivers": "Destinataires",
-    "notify_users_help": "Noms d'utilisateur Telegram séparés par des virgules. Vide : tous les utilisateurs de l'instance."
+    "notify_users_help": "Noms d'utilisateur Telegram séparés par des virgules. Vide : tous les utilisateurs de l'instance.",
+    "Vacation commands from Telegram": "Commandes de vacances depuis Telegram",
+    "telegram_commands_help": "À désactiver lorsqu'un script gère les vacances et répond lui-même à « Urlaub … »."
 }

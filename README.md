@@ -41,6 +41,7 @@ Status: early version, tested with one room thermostat (JUNG HOME app 2.3.0, exp
 | Vacation setpoint | Setpoint during the vacation setback (default 17 °C). |
 | Pre-heating before the return | Hours before `vacation.returnAt` when the previous setpoints come back (default 24). |
 | Messages | Telegram instance and receivers (empty = all users) for the message about a room changed by hand during the vacation. |
+| Vacation commands from Telegram | On by default. Switch off when a script controls the vacation and answers `Urlaub …` itself; the button **Back to the vacation setback** keeps working. |
 
 ### States (per thermostat, `thermostats.<address>`)
 
@@ -109,6 +110,7 @@ JUNG and JUNG HOME are trademarks of ALBRECHT JUNG GMBH & CO. KG; this project i
 - (Sven-83) vacation setback with pre-heating before the return and a Telegram message when a room is changed by hand during the vacation
 - (Sven-83) Telegram commands for the vacation setback and a button to bring a room back into it; `vacation` state per thermostat
 - (Sven-83) dates in Telegram commands: without dots or year, short year, time alone, tomorrow, weekdays
+- (Sven-83) setting to leave the vacation commands from Telegram to a script
 - (Sven-83) shutdown no longer waits for timers the adapter refuses while stopping
 
 ### 0.0.1 (2026-11-15)

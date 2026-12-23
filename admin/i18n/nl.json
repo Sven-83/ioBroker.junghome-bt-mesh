@@ -26,5 +26,7 @@
     "notify_help": "Tekstbericht als een ruimte tijdens de vakantie met de hand wordt gewijzigd",
     "Telegram instance": "Telegram-instantie",
     "Receivers": "Ontvangers",
-    "notify_users_help": "Telegram-gebruikersnamen, gescheiden door komma's. Leeg: alle gebruikers van de instantie."
+    "notify_users_help": "Telegram-gebruikersnamen, gescheiden door komma's. Leeg: alle gebruikers van de instantie.",
+    "Vacation commands from Telegram": "Vakantieopdrachten via Telegram",
+    "telegram_commands_help": "Uitschakelen als een script de vakantie regelt en zelf op \"Urlaub …\" antwoordt."
 }

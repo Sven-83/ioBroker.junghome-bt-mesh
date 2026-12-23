@@ -176,6 +176,7 @@ describe('config', () => {
         vacationSetpoint: 17,
         vacationPreheatHours: 24,
         notifyEnabled: true,
+        telegramCommands: true,
         notifyInstance: 'telegram.0',
         notifyUsers: '',
     };
@@ -207,6 +208,10 @@ describe('config', () => {
         expect(c.notifyInstance).to.equal('telegram.1');
         expect(c.notifyUsers).to.deep.equal(['a', 'b']);
         expect(checkConfig({ ...base, notifyEnabled: false }).config.notifyInstance).to.equal('');
+        // an instance from before the setting keeps answering
+        const { telegramCommands: _new, ...old } = base;
+        expect(checkConfig(old as typeof base).config.telegramCommands).to.equal(true);
+        expect(checkConfig({ ...base, telegramCommands: false }).config.telegramCommands).to.equal(false);
         const bad = checkConfig({ ...base, notifyInstance: 'not an instance', vacationSetpoint: 40 });
         expect(bad.config.notifyInstance).to.equal('');
         expect(bad.config.vacationSetpoint).to.equal(17);

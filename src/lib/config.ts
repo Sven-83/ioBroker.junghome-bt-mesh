@@ -23,6 +23,8 @@ export interface CheckedConfig {
     notifyInstance: string;
     /** Receivers (user names), empty = all users of the instance */
     notifyUsers: string[];
+    /** Handle vacation commands from Telegram; false = another vacation control (e.g. a script) does that */
+    telegramCommands: boolean;
 }
 
 const HOST = /^[a-zA-Z0-9]([a-zA-Z0-9.-]{0,251}[a-zA-Z0-9])?$/;
@@ -134,6 +136,8 @@ export function checkConfig(native: ioBroker.AdapterConfig): {
             ),
             notifyInstance: messenger(native.notifyEnabled, native.notifyInstance, warnings),
             notifyUsers: receivers(native.notifyUsers),
+            // instances from before this setting have no value: keep handling the commands
+            telegramCommands: native.telegramCommands !== false,
         },
         errors,
         warnings,

@@ -98,7 +98,8 @@
         "vacationPreheatHours": 24,
         "notifyEnabled": true,
         "notifyInstance": "telegram.0",
-        "notifyUsers": ""
+        "notifyUsers": "",
+        "telegramCommands": true
     },
     "encryptedNative": [
         "meshExport",

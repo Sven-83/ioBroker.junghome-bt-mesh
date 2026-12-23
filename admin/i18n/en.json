@@ -26,5 +26,7 @@
     "notify_help": "Text message when a room is changed by hand during the vacation",
     "Telegram instance": "Telegram instance",
     "Receivers": "Receivers",
-    "notify_users_help": "Telegram user names, separated by commas. Empty: all users of the instance."
+    "notify_users_help": "Telegram user names, separated by commas. Empty: all users of the instance.",
+    "Vacation commands from Telegram": "Vacation commands from Telegram",
+    "telegram_commands_help": "Switch off when a script controls the vacation and answers \"Urlaub …\" itself."
 }

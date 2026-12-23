@@ -20,6 +20,7 @@ var vacation_exports = {};
 __export(vacation_exports, {
   MAX_VACATION_DAYS: () => MAX_VACATION_DAYS,
   REJOIN_PREFIX: () => REJOIN_PREFIX,
+  handlesCommand: () => handlesCommand,
   leaveSetback: () => leaveSetback,
   manualChangeText: () => manualChangeText,
   parseReturnAt: () => parseReturnAt,
@@ -245,6 +246,9 @@ function rejoinPrevious(v, id, current) {
   const previous = id in v.left ? v.left[id] : current;
   return previous !== null && Number.isFinite(previous) && previous > v.target + 0.01 ? previous : null;
 }
+function handlesCommand(cmd, enabled) {
+  return enabled || cmd.kind === "rejoin";
+}
 const REJOIN_PREFIX = "jhbm:rejoin:";
 function parseVacationCommand(request) {
   if (typeof request !== "string") {
@@ -315,6 +319,7 @@ function rejoinText(german, room, target, previous) {
 0 && (module.exports = {
   MAX_VACATION_DAYS,
   REJOIN_PREFIX,
+  handlesCommand,
   leaveSetback,
   manualChangeText,
   parseReturnAt,

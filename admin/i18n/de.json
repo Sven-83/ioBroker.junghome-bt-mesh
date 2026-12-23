@@ -26,5 +26,7 @@
     "notify_help": "Textnachricht, wenn ein Raum während des Urlaubs von Hand verstellt wird",
     "Telegram instance": "Telegram-Instanz",
     "Receivers": "Empfänger",
-    "notify_users_help": "Telegram-Benutzernamen, durch Kommas getrennt. Leer: alle Benutzer der Instanz."
+    "notify_users_help": "Telegram-Benutzernamen, durch Kommas getrennt. Leer: alle Benutzer der Instanz.",
+    "Vacation commands from Telegram": "Urlaubsbefehle aus Telegram",
+    "telegram_commands_help": "Ausschalten, wenn ein Skript den Urlaub steuert und „Urlaub …“ selbst beantwortet."
 }

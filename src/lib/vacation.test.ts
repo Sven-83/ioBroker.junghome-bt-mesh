@@ -2,6 +2,7 @@ import { expect } from 'chai';
 import {
     MAX_VACATION_DAYS,
     REJOIN_PREFIX,
+    handlesCommand,
     leaveSetback,
     manualChangeText,
     parseVacationCommand,
@@ -30,6 +31,15 @@ const V: VacationState = {
 };
 
 describe('vacation', () => {
+    it('leaves the commands to a script when switched off, except its own button', () => {
+        for (const text of ['Urlaub', 'Urlaub bis 24.12.', 'Urlaub aus', 'Urlaub?']) {
+            const cmd = parseVacationCommand(text)!;
+            expect(handlesCommand(cmd, true), text).to.equal(true);
+            expect(handlesCommand(cmd, false), text).to.equal(false);
+        }
+        expect(handlesCommand(parseVacationCommand(`${REJOIN_PREFIX}0006`)!, false)).to.equal(true);
+    });
+
     it('brings the setpoints back the given hours before the return', () => {
         expect(preheatFrom(V)).to.equal(NOW + 48 * H);
         expect(vacationDue(V, NOW + 48 * H - 1)).to.equal(false);

@@ -26,5 +26,7 @@
     "notify_help": "Текстове повідомлення, якщо кімнату змінили вручну під час відпустки",
     "Telegram instance": "Екземпляр Telegram",
     "Receivers": "Отримувачі",
-    "notify_users_help": "Імена користувачів Telegram через кому. Порожньо: усі користувачі екземпляра."
+    "notify_users_help": "Імена користувачів Telegram через кому. Порожньо: усі користувачі екземпляра.",
+    "Vacation commands from Telegram": "Команди відпустки з Telegram",
+    "telegram_commands_help": "Вимкніть, якщо відпусткою керує скрипт і сам відповідає на «Urlaub …»."
 }

@@ -105,7 +105,9 @@ function checkConfig(native) {
         warnings
       ),
       notifyInstance: messenger(native.notifyEnabled, native.notifyInstance, warnings),
-      notifyUsers: receivers(native.notifyUsers)
+      notifyUsers: receivers(native.notifyUsers),
+      // instances from before this setting have no value: keep handling the commands
+      telegramCommands: native.telegramCommands !== false
     },
     errors,
     warnings
